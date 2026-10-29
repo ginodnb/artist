@@ -9,7 +9,7 @@ export const profile = {
 
 // Centralized event data for hero
 export const event = {
-	title: 'SEPT / OCTOBER DATES UP NOW',
+	title: 'CAMBRIDGE RAVE ON SALE NOW',
 	location: '',
 	date: '',
 	description: 'it gets like that...'
@@ -19,7 +19,7 @@ export const event = {
 // CTA / actions used across the site (centralized)
 export const ctas = {
     tourDates: {
-        label: 'tour dates / tickets🎟️',
+        label: 'Cambridge / autumn tickets',
         href: '/tour-dates'
     }
 };
