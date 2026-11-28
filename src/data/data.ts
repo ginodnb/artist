@@ -92,11 +92,15 @@ export const links = [
 	// },
 	{
 		title: 'Live sets / mixes',
-		items: [
-						{
-				title: 'GINO @ POINTERS, AUCKLAND NZ',
-				href: 'https://youtu.be/rAJqhboGZok',
-				"image": "https://i1.sndcdn.com/artworks-mBN9LCDyokAYNdnB-8K6muw-t500x500.png"
+		items: [{
+				title: 'GINO & WAEYS B2B Kool FM',
+				href: 'https://www.youtube.com/watch?v=8zCppFpbXYY',
+				"image": "https://i.ytimg.com/vi/8zCppFpbXYY/sddefault.jpg?v=6af4ab2d"
+			},
+			{
+				title: 'TURNO & GINO LIR',
+				href: 'https://www.youtube.com/watch?v=aV-XgVL34U0',
+				"image": "https://i.ytimg.com/vi/aV-XgVL34U0/sddefault.jpg?v=6aa128be"
 			},
 			{
 				title: 'CRUCLASH W LATTE',
