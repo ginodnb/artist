@@ -1,6 +1,6 @@
 export const tourDates = [
     {
-        season: 'AUTUMN SZN 🎃',
+        season: 'WINTER SZN 🎃',
         dates: [
 
         ]
@@ -9,31 +9,24 @@ export const tourDates = [
         season: '',
         dates: [
             {
-                date: '23.10',
-                location: 'London',
-                venue: 'Fabric',
-                href: 'https://www.fabriclondon.com/event/fabriclive-x-critical-sound',
+                date: '12.12',
+                location: 'Toulouse FR',
+                venue: '',
+                href: 'https://lebikini.com/2026/12/12/critical-sound-kasra-waeys-gino-fade-black-visla',
                 hrefLabel: 'Tickets',
             },
             {
-                date: '31.10',
-                location: 'Bristol',
-                venue: 'Document',
-                href: 'https://www.skiddle.com/whats-on/Bristol/DOCUMENT-Bristol/MHITR-Halloween-Bristol-w-Hedex-Basslayerz--Raze-Soundsystem/42568064/',
-                hrefLabel: 'Tickets SOLD OUT',
-            },
-            {
-                date: '13.11',
-                location: 'Exeter',
-                venue: 'Move',
-                href: 'https://www.skiddle.com/whats-on/Exeter/Move-Exeter/AMC--PHANTOM-GINO--more--131126--Move-Exeter/42568181/',
+                date: '18.12',
+                location: 'Bremen DE',
+                venue: 't',
+                href: 'https://clubinio.de/events/USEZH',
                 hrefLabel: 'Tickets',
             },
-                        {
-                date: '21.11',
-                location: 'Cambridge',
-                venue: 'Kiki',
-                href: 'https://www.skiddle.com/whats-on/Cambridge/Kiki-Cambridge/Clam-Records-Presents-Gino--more/42820208/',
+            {
+                date: '21.01',
+                location: 'Phuket TH',
+                venue: 'Dnb Allstars Festival',
+                href: 'https://www.dnballstars.com/events/dnb-allstars-thailand-2027/',
                 hrefLabel: 'Tickets',
             },
 
