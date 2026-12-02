@@ -328,12 +328,19 @@ interface Props {
     height: 20px;
   }
 
-  #sib-container input:-ms-input-placeholder,
-  #sib-container input::placeholder,
-  #sib-container textarea::placeholder {
+  #sib-form-container #sib-container .entry__field input,
+  #sib-form-container #sib-container .entry__field textarea {
+    color: #3c4858;
+    background-color: #fff;
+    color-scheme: light;
+  }
+
+  #sib-form-container #sib-container .entry__field input::placeholder,
+  #sib-form-container #sib-container .entry__field textarea::placeholder {
     font-family: Helvetica, sans-serif;
     text-align: left;
-    color: #c0ccda;
+    color: #697586;
+    opacity: 1;
   }
 
   #sib-container a {
